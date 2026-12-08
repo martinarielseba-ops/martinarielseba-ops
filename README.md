@@ -1,4 +1,4 @@
-# Hi, I'm Martín Seba 👋
+# Hi, I'm Martín Seba 
 
 **Web developer & IT technician** based in Miramar, Argentina.
 Co-founder of [Fox Circuit](https://foxcircuit.com/en/).
