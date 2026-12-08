@@ -7,7 +7,7 @@ I build websites, digital menus and custom tools with their own backend, deploy 
 
 🟢 Available for new projects
 
-[Portfolio](https://marseba.dev/en.html) · [Résumé](https://marseba.dev/cv-en.html) · [LinkedIn](https://www.linkedin.com/in/martin-ariel-8a6395450/) · [Email](mailto:martinarielseba@gmail.com)
+[Portfolio](https://marseba.dev/en.html) · [Résumé](https://marseba.dev/cv-en.html) · [LinkedIn](https://www.linkedin.com/in/marseba/) · [Email](mailto:martinarielseba@gmail.com)
 
 ## What I do
 
